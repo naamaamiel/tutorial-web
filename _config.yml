@@ -29,6 +29,9 @@ callouts:
   construction:
     title: Under Construction!
     color: red
+  version:
+    title: gem5 Version Note
+    color: yellow
   note:
     title: Please Note!
     color: green
