@@ -29,5 +29,8 @@ callouts:
   construction:
     title: Under Construction!
     color: red
+  note:
+    title: Please Note!
+    color: green
 
 enable_copy_code_button: true
